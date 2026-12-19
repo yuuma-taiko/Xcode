@@ -1,0 +1,5 @@
+# Actionsで毎回生成するのでコミットしない
+*.xcodeproj
+build/
+Payload/
+*.ipa
